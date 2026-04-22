@@ -1,0 +1,100 @@
+C:\Users\MauricioAsenjo\AppData\Local\Temporary Projects\Sender\bin\Debug\Sender.exe
+C:\Users\MauricioAsenjo\AppData\Local\Temporary Projects\Sender\bin\Debug\Sender.pdb
+C:\Users\MauricioAsenjo\AppData\Local\Temporary Projects\Sender\obj\x86\Debug\ResolveAssemblyReference.cache
+C:\Users\MauricioAsenjo\AppData\Local\Temporary Projects\Sender\obj\x86\Debug\Sender.Form1.resources
+C:\Users\MauricioAsenjo\AppData\Local\Temporary Projects\Sender\obj\x86\Debug\Sender.Properties.Resources.resources
+C:\Users\MauricioAsenjo\AppData\Local\Temporary Projects\Sender\obj\x86\Debug\GenerateResource.read.1.tlog
+C:\Users\MauricioAsenjo\AppData\Local\Temporary Projects\Sender\obj\x86\Debug\GenerateResource.write.1.tlog
+C:\Users\MauricioAsenjo\AppData\Local\Temporary Projects\Sender\obj\x86\Debug\Sender.exe
+C:\Users\MauricioAsenjo\AppData\Local\Temporary Projects\Sender\obj\x86\Debug\Sender.pdb
+C:\Users\MauricioAsenjo\Documents\Computador - Casa\Apostilas\2013\PrimeiroSemestre\Santa C#\Semana05\Sender\Sender\obj\x86\Debug\Sender.exe
+C:\Users\MauricioAsenjo\Documents\Computador - Casa\Apostilas\2013\PrimeiroSemestre\Santa C#\Semana05\Sender\Sender\obj\x86\Debug\Sender.pdb
+C:\Users\MauricioAsenjo\Documents\Computador - Casa\Apostilas\2014\PrimeiroSemestre\Santa C#\Bim01Semana05\Sender\Sender\obj\x86\Debug\Sender.exe
+C:\Users\MauricioAsenjo\Documents\Computador - Casa\Apostilas\2014\PrimeiroSemestre\Santa C#\Bim01Semana05\Sender\Sender\obj\x86\Debug\Sender.pdb
+C:\Users\MauricioAsenjo\Documents\Computador - Casa\Apostilas\2014\PrimeiroSemestre\Santa C#\Bim01Semana05\Sender\Sender\bin\Debug\Sender.exe
+C:\Users\MauricioAsenjo\Documents\Computador - Casa\Apostilas\2014\PrimeiroSemestre\Santa C#\Bim01Semana05\Sender\Sender\bin\Debug\Sender.pdb
+C:\Users\MauricioAsenjo\Documents\Computador - Casa\Apostilas\2014\PrimeiroSemestre\Santa C#\Bim01Semana05\Sender\Sender\obj\x86\Debug\Sender.Form1.resources
+C:\Users\MauricioAsenjo\Documents\Computador - Casa\Apostilas\2014\PrimeiroSemestre\Santa C#\Bim01Semana05\Sender\Sender\obj\x86\Debug\Sender.Properties.Resources.resources
+C:\Users\MauricioAsenjo\Documents\Computador - Casa\Apostilas\2014\PrimeiroSemestre\Santa C#\Bim01Semana05\Sender\Sender\obj\x86\Debug\Sender.csproj.GenerateResource.Cache
+C:\Users\MauricioAsenjo\Documents\Computador - Casa\Apostilas\2015\Primeiro Semestre\Santa C#\Bim01Semana05 Manha\Sender\Sender\obj\x86\Debug\Sender.exe
+C:\Users\MauricioAsenjo\Documents\Computador - Casa\Apostilas\2015\Primeiro Semestre\Santa C#\Bim01Semana05 Manha\Sender\Sender\obj\x86\Debug\Sender.pdb
+C:\Users\MauricioAsenjo\Documents\Computador - Casa\Apostilas\2015\Primeiro Semestre\Santa C#\Bim01Semana05 Manha\Sender\Sender\bin\Debug\Sender.exe
+C:\Users\MauricioAsenjo\Documents\Computador - Casa\Apostilas\2015\Primeiro Semestre\Santa C#\Bim01Semana05 Manha\Sender\Sender\bin\Debug\Sender.pdb
+C:\Users\MauricioAsenjo\Documents\Computador - Casa\Apostilas\2015\Primeiro Semestre\Santa C#\Bim01Semana05 Manha\Sender\Sender\obj\x86\Debug\Sender.csprojResolveAssemblyReference.cache
+C:\Users\MauricioAsenjo\Documents\Computador - Casa\Apostilas\2015\Primeiro Semestre\Santa C#\Bim01Semana05 Manha\Sender\Sender\obj\x86\Debug\Sender.Form1.resources
+C:\Users\MauricioAsenjo\Documents\Computador - Casa\Apostilas\2015\Primeiro Semestre\Santa C#\Bim01Semana05 Manha\Sender\Sender\obj\x86\Debug\Sender.Properties.Resources.resources
+C:\Users\MauricioAsenjo\Documents\Computador - Casa\Apostilas\2015\Primeiro Semestre\Santa C#\Bim01Semana05 Manha\Sender\Sender\obj\x86\Debug\Sender.csproj.GenerateResource.Cache
+C:\Users\MauricioAsenjo\Documents\Computador - Casa\Apostilas\2016\Primeiro Semestre\Santa C# noite\Aula11\Sender\Sender\obj\x86\Debug\Sender.exe
+C:\Users\MauricioAsenjo\Documents\Computador - Casa\Apostilas\2016\Primeiro Semestre\Santa C# noite\Aula11\Sender\Sender\obj\x86\Debug\Sender.pdb
+C:\Users\asenj\OneDrive\Documentos\Meus Documentos\Computador - Casa\Apostilas\2018\PrimeiroSemestre\Santa C# manha\Bim02Aula01\Parte II\Sender\Sender\bin\Debug\Sender.exe
+C:\Users\asenj\OneDrive\Documentos\Meus Documentos\Computador - Casa\Apostilas\2018\PrimeiroSemestre\Santa C# manha\Bim02Aula01\Parte II\Sender\Sender\bin\Debug\Sender.pdb
+C:\Users\asenj\OneDrive\Documentos\Meus Documentos\Computador - Casa\Apostilas\2018\PrimeiroSemestre\Santa C# manha\Bim02Aula01\Parte II\Sender\Sender\obj\x86\Debug\Sender.csprojResolveAssemblyReference.cache
+C:\Users\asenj\OneDrive\Documentos\Meus Documentos\Computador - Casa\Apostilas\2018\PrimeiroSemestre\Santa C# manha\Bim02Aula01\Parte II\Sender\Sender\obj\x86\Debug\Sender.Form1.resources
+C:\Users\asenj\OneDrive\Documentos\Meus Documentos\Computador - Casa\Apostilas\2018\PrimeiroSemestre\Santa C# manha\Bim02Aula01\Parte II\Sender\Sender\obj\x86\Debug\Sender.Properties.Resources.resources
+C:\Users\asenj\OneDrive\Documentos\Meus Documentos\Computador - Casa\Apostilas\2018\PrimeiroSemestre\Santa C# manha\Bim02Aula01\Parte II\Sender\Sender\obj\x86\Debug\Sender.csproj.GenerateResource.Cache
+C:\Users\asenj\OneDrive\Documentos\Meus Documentos\Computador - Casa\Apostilas\2018\PrimeiroSemestre\Santa C# manha\Bim02Aula01\Parte II\Sender\Sender\obj\x86\Debug\Sender.exe
+C:\Users\asenj\OneDrive\Documentos\Meus Documentos\Computador - Casa\Apostilas\2018\PrimeiroSemestre\Santa C# manha\Bim02Aula01\Parte II\Sender\Sender\obj\x86\Debug\Sender.pdb
+C:\Users\asenj\OneDrive\Documentos\Meus Documentos\Computador - Casa\Apostilas\2019\PrimeiroSemestre\Santa C#\Bim02Aula08\Parte II\Sender\Sender\bin\Debug\Sender.exe
+C:\Users\asenj\OneDrive\Documentos\Meus Documentos\Computador - Casa\Apostilas\2019\PrimeiroSemestre\Santa C#\Bim02Aula08\Parte II\Sender\Sender\bin\Debug\Sender.pdb
+C:\Users\asenj\OneDrive\Documentos\Meus Documentos\Computador - Casa\Apostilas\2019\PrimeiroSemestre\Santa C#\Bim02Aula08\Parte II\Sender\Sender\obj\x86\Debug\Sender.csprojResolveAssemblyReference.cache
+C:\Users\asenj\OneDrive\Documentos\Meus Documentos\Computador - Casa\Apostilas\2019\PrimeiroSemestre\Santa C#\Bim02Aula08\Parte II\Sender\Sender\obj\x86\Debug\Sender.Form1.resources
+C:\Users\asenj\OneDrive\Documentos\Meus Documentos\Computador - Casa\Apostilas\2019\PrimeiroSemestre\Santa C#\Bim02Aula08\Parte II\Sender\Sender\obj\x86\Debug\Sender.Properties.Resources.resources
+C:\Users\asenj\OneDrive\Documentos\Meus Documentos\Computador - Casa\Apostilas\2019\PrimeiroSemestre\Santa C#\Bim02Aula08\Parte II\Sender\Sender\obj\x86\Debug\Sender.csproj.GenerateResource.Cache
+C:\Users\asenj\OneDrive\Documentos\Meus Documentos\Computador - Casa\Apostilas\2019\PrimeiroSemestre\Santa C#\Bim02Aula08\Parte II\Sender\Sender\obj\x86\Debug\Sender.exe
+C:\Users\asenj\OneDrive\Documentos\Meus Documentos\Computador - Casa\Apostilas\2019\PrimeiroSemestre\Santa C#\Bim02Aula08\Parte II\Sender\Sender\obj\x86\Debug\Sender.pdb
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2020\PrimeiroSemestre\SantaC#\Bim01Aula08Corona03\Parte II ComponentesDinamicos\Sender\Sender\bin\Debug\Sender.exe
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2020\PrimeiroSemestre\SantaC#\Bim01Aula08Corona03\Parte II ComponentesDinamicos\Sender\Sender\bin\Debug\Sender.pdb
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2020\PrimeiroSemestre\SantaC#\Bim01Aula08Corona03\Parte II ComponentesDinamicos\Sender\Sender\obj\x86\Debug\Sender.csprojAssemblyReference.cache
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2020\PrimeiroSemestre\SantaC#\Bim01Aula08Corona03\Parte II ComponentesDinamicos\Sender\Sender\obj\x86\Debug\Sender.Form1.resources
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2020\PrimeiroSemestre\SantaC#\Bim01Aula08Corona03\Parte II ComponentesDinamicos\Sender\Sender\obj\x86\Debug\Sender.Properties.Resources.resources
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2020\PrimeiroSemestre\SantaC#\Bim01Aula08Corona03\Parte II ComponentesDinamicos\Sender\Sender\obj\x86\Debug\Sender.csproj.GenerateResource.cache
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2020\PrimeiroSemestre\SantaC#\Bim01Aula08Corona03\Parte II ComponentesDinamicos\Sender\Sender\obj\x86\Debug\Sender.csproj.CoreCompileInputs.cache
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2020\PrimeiroSemestre\SantaC#\Bim01Aula08Corona03\Parte II ComponentesDinamicos\Sender\Sender\obj\x86\Debug\Sender.exe
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2020\PrimeiroSemestre\SantaC#\Bim01Aula08Corona03\Parte II ComponentesDinamicos\Sender\Sender\obj\x86\Debug\Sender.pdb
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2020\PrimeiroSemestre\SantaC#\Bim01Aula09Corona05\Sender02\Sender\bin\Debug\Sender.exe
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2020\PrimeiroSemestre\SantaC#\Bim01Aula09Corona05\Sender02\Sender\bin\Debug\Sender.pdb
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2020\PrimeiroSemestre\SantaC#\Bim01Aula09Corona05\Sender02\Sender\obj\x86\Debug\Sender.csprojAssemblyReference.cache
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2020\PrimeiroSemestre\SantaC#\Bim01Aula09Corona05\Sender02\Sender\obj\x86\Debug\Sender.Form1.resources
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2020\PrimeiroSemestre\SantaC#\Bim01Aula09Corona05\Sender02\Sender\obj\x86\Debug\Sender.Properties.Resources.resources
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2020\PrimeiroSemestre\SantaC#\Bim01Aula09Corona05\Sender02\Sender\obj\x86\Debug\Sender.csproj.GenerateResource.cache
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2020\PrimeiroSemestre\SantaC#\Bim01Aula09Corona05\Sender02\Sender\obj\x86\Debug\Sender.csproj.CoreCompileInputs.cache
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2020\PrimeiroSemestre\SantaC#\Bim01Aula09Corona05\Sender02\Sender\obj\x86\Debug\Sender.exe
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2020\PrimeiroSemestre\SantaC#\Bim01Aula09Corona05\Sender02\Sender\obj\x86\Debug\Sender.pdb
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2020\PrimeiroSemestre\SantaC#\Bim01Aula09Corona05\Sender01\Sender\bin\Debug\Sender.exe
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2020\PrimeiroSemestre\SantaC#\Bim01Aula09Corona05\Sender01\Sender\bin\Debug\Sender.pdb
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2020\PrimeiroSemestre\SantaC#\Bim01Aula09Corona05\Sender01\Sender\obj\x86\Debug\Sender.csprojAssemblyReference.cache
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2020\PrimeiroSemestre\SantaC#\Bim01Aula09Corona05\Sender01\Sender\obj\x86\Debug\Sender.Form1.resources
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2020\PrimeiroSemestre\SantaC#\Bim01Aula09Corona05\Sender01\Sender\obj\x86\Debug\Sender.Properties.Resources.resources
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2020\PrimeiroSemestre\SantaC#\Bim01Aula09Corona05\Sender01\Sender\obj\x86\Debug\Sender.csproj.GenerateResource.cache
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2020\PrimeiroSemestre\SantaC#\Bim01Aula09Corona05\Sender01\Sender\obj\x86\Debug\Sender.csproj.CoreCompileInputs.cache
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2020\PrimeiroSemestre\SantaC#\Bim01Aula09Corona05\Sender01\Sender\obj\x86\Debug\Sender.exe
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2020\PrimeiroSemestre\SantaC#\Bim01Aula09Corona05\Sender01\Sender\obj\x86\Debug\Sender.pdb
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2021\Primeiro Semestre\Santa LinguagemProgramacao\Bim01Aula05\Sender01\Sender\bin\Debug\Sender.exe
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2021\Primeiro Semestre\Santa LinguagemProgramacao\Bim01Aula05\Sender01\Sender\bin\Debug\Sender.pdb
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2021\Primeiro Semestre\Santa LinguagemProgramacao\Bim01Aula05\Sender01\Sender\obj\x86\Debug\Sender.csprojAssemblyReference.cache
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2021\Primeiro Semestre\Santa LinguagemProgramacao\Bim01Aula05\Sender01\Sender\obj\x86\Debug\Sender.Form1.resources
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2021\Primeiro Semestre\Santa LinguagemProgramacao\Bim01Aula05\Sender01\Sender\obj\x86\Debug\Sender.Properties.Resources.resources
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2021\Primeiro Semestre\Santa LinguagemProgramacao\Bim01Aula05\Sender01\Sender\obj\x86\Debug\Sender.csproj.GenerateResource.cache
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2021\Primeiro Semestre\Santa LinguagemProgramacao\Bim01Aula05\Sender01\Sender\obj\x86\Debug\Sender.csproj.CoreCompileInputs.cache
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2021\Primeiro Semestre\Santa LinguagemProgramacao\Bim01Aula05\Sender01\Sender\obj\x86\Debug\Sender.exe
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2021\Primeiro Semestre\Santa LinguagemProgramacao\Bim01Aula05\Sender01\Sender\obj\x86\Debug\Sender.pdb
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2021\Primeiro Semestre\Santa LinguagemProgramacao\Bim01Aula05\Ex03Sender\Sender\bin\Debug\Sender.exe
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2021\Primeiro Semestre\Santa LinguagemProgramacao\Bim01Aula05\Ex03Sender\Sender\bin\Debug\Sender.pdb
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2021\Primeiro Semestre\Santa LinguagemProgramacao\Bim01Aula05\Ex03Sender\Sender\obj\x86\Debug\Sender.csprojAssemblyReference.cache
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2021\Primeiro Semestre\Santa LinguagemProgramacao\Bim01Aula05\Ex03Sender\Sender\obj\x86\Debug\Sender.Form1.resources
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2021\Primeiro Semestre\Santa LinguagemProgramacao\Bim01Aula05\Ex03Sender\Sender\obj\x86\Debug\Sender.Properties.Resources.resources
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2021\Primeiro Semestre\Santa LinguagemProgramacao\Bim01Aula05\Ex03Sender\Sender\obj\x86\Debug\Sender.csproj.GenerateResource.cache
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2021\Primeiro Semestre\Santa LinguagemProgramacao\Bim01Aula05\Ex03Sender\Sender\obj\x86\Debug\Sender.csproj.CoreCompileInputs.cache
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2021\Primeiro Semestre\Santa LinguagemProgramacao\Bim01Aula05\Ex03Sender\Sender\obj\x86\Debug\Sender.exe
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2021\Primeiro Semestre\Santa LinguagemProgramacao\Bim01Aula05\Ex03Sender\Sender\obj\x86\Debug\Sender.pdb
+C:\Users\unisanta\Downloads\Bim02Aula07\Ex03Dinamico\Sender\bin\Debug\Sender.exe.config
+C:\Users\unisanta\Downloads\Bim02Aula07\Ex03Dinamico\Sender\bin\Debug\Sender.exe
+C:\Users\unisanta\Downloads\Bim02Aula07\Ex03Dinamico\Sender\bin\Debug\Sender.pdb
+C:\Users\unisanta\Downloads\Bim02Aula07\Ex03Dinamico\Sender\obj\x86\Debug\Sender.csproj.AssemblyReference.cache
+C:\Users\unisanta\Downloads\Bim02Aula07\Ex03Dinamico\Sender\obj\x86\Debug\Sender.csproj.SuggestedBindingRedirects.cache
+C:\Users\unisanta\Downloads\Bim02Aula07\Ex03Dinamico\Sender\obj\x86\Debug\Sender.Form1.resources
+C:\Users\unisanta\Downloads\Bim02Aula07\Ex03Dinamico\Sender\obj\x86\Debug\Sender.Properties.Resources.resources
+C:\Users\unisanta\Downloads\Bim02Aula07\Ex03Dinamico\Sender\obj\x86\Debug\Sender.csproj.GenerateResource.cache
+C:\Users\unisanta\Downloads\Bim02Aula07\Ex03Dinamico\Sender\obj\x86\Debug\Sender.csproj.CoreCompileInputs.cache
+C:\Users\unisanta\Downloads\Bim02Aula07\Ex03Dinamico\Sender\obj\x86\Debug\Sender.exe
+C:\Users\unisanta\Downloads\Bim02Aula07\Ex03Dinamico\Sender\obj\x86\Debug\Sender.pdb
